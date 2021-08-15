@@ -79,3 +79,5 @@ mkdir -p A11/R2
 cd A11/R1
 bpp --cfile ../../lizards.bpp.A11.ctl
 ```
+
+#### Next: [BPP Assumptions](https://github.com/bpp/bpp-tutorial/wiki/BPP-assumptions-models-and-input-files)
