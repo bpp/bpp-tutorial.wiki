@@ -149,7 +149,7 @@ The parameters of the two algorithms affect how the values for &theta;<sub>j</su
 | #               |  <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_j^*" title="\Large \theta_j^*" />          | <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_k^*" title="\Large \theta_k^*" />           |  Typical values  |
 | :-------------: | :-------------------: | :-------------------: | :----------------: |
 | **Algorithm 0** | <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_j^* = \theta_i e^{\epsilon(u_2-0.5)}" title="\Large \theta_j^* = \theta_i e^{\epsilon(u_2-0.5)}" />  |  <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_k^* = \theta_i e^{\epsilon(u_2-0.5)}" title="\Large \theta_k^* = \theta_i e^{\epsilon(u_3-0.5)}" />                |  &epsilon; = 1,2,5,10,20 |
-| **Algorithm 1** | <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_j^* \sim G(\alpha, \alpha / (m\theta_i))" title="\Large \theta_j^* \sim G(\alpha, \alpha / (m\theta_i))" />  |  <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_k^* \sim G(\alpha, \alpha / (m\theta_i))" title="\Large \theta_k^* \sim G(\alpha, \alpha / (m\theta_i))" /> | &alpha;=1,1.5,2 and m=0.5,1,2 |
+| **Algorithm 1** | <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_j^* \sim \Gamma(\alpha, \alpha / (m\theta_i))" title="\Large \theta_j^* \sim \Gamma(\alpha, \alpha / (m\theta_i))" />  |  <img src="https://latex.codecogs.com/svg.latex?\Large&space;\theta_k^* \sim \Gamma(\alpha, \alpha / (m\theta_i))" title="\Large \theta_k^* \sim \Gamma(\alpha, \alpha / (m\theta_i))" /> | &alpha;=1,1.5,2 and m=0.5,1,2 |
 
 
 **It is advisable to run the same analysis at least twice using both algorithms.**
