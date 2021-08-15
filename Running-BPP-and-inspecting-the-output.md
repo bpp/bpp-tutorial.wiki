@@ -3,11 +3,11 @@
 Run two analyses in order to ensure 
 
 ```bash
-mkdir -p R1 R2
-cd R1
-bpp --cfile A11.bpp.ctl
+mkdir -p A11/R1 A11/R2
+cd A11/R1
+bpp --cfile ../../lizards.bpp.A11.ctl
 cd ../R2
-bpp --cfile A11.bpp.ctl
+bpp --cfile ../../lizards.bpp.A11.ctl
 ```
 
 
