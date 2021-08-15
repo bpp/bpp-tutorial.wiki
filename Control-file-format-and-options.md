@@ -133,7 +133,11 @@ threads = 2 1 1
 
 ### Species delimitation algorithms
 
-We have two rj-MCMC algorithms for species delimitations which can be activated using the `speciesdelimitation` option. Both use split and join functions of collpasing or splitting populations. 
+We have two rj-MCMC algorithms for species delimitations which can be activated using the `speciesdelimitation` option.
+
+![](https://github.com/bpp/bpp-tutorial/blob/master/figs/delimitations.png)
+
+Both use split and join functions of collpasing or splitting populations. 
 
 ```
 speciesdelimitation = 1 0 2       # species delimitation algorithm 0 finetune (e)
@@ -143,6 +147,8 @@ speciesdelimitation = 1 1 2 0.5   # species delimitation algorithm 1 finetune (a
 The two algorithms differ in the way the "Split" move is carried out. A *joined* (or *collapsed*) can be split if either
 it is the root, or its mother node is already split.
 Suppose a node i is selected for splitting. The split move changes the current species-delimitation model which includes parameter &theta;<sub>i</sub> into a new delimitation model with parameter &theta;<sub>i</sub> <sup>&ast;</sup> and the additional parameters &tau;<sub>i</sub><sup>&ast;</sup>, &theta;<sub>j</sub><sup>&ast;</sup> and &theta;<sub>k</sub><sup>&ast;</sup>
+
+<img src="https://raw.githubusercontent.com/bpp/bpp-tutorial/master/figs/thetaSplit.png" alt="drawing" width="480"/>
 
 The parameters of the two algorithms affect how the values for &theta;<sub>j</sub><sup>&ast;</sup> and &theta;<sub>k</sub><sup>&ast;</sup> are proposed. The algorithms make use of three random variables *u<sub>1</sub>*, *u<sub>2</sub>* and *u<sub>3</sub>* to achieve dimension matching from parameters (&theta;<sub>i</sub>, u<sub>1</sub>, u<sub>2</sub>, u<sub>3</sub>) to (&theta;<sub>i</sub><sup>&ast;</sup>, &tau;<sub>i</sub><sup>&ast;</sup>,&theta;<sub>j</sub><sup>&ast;</sup>,&theta;<sub>k</sub><sup>&ast;</sup>). The table below shows how &theta; values are mapped:
 
