@@ -14,7 +14,10 @@ bpp --cfile A11.bpp.ctl
 
 ## Output screen
 
-Output shown on screen is also logged in the file specified by the `outfile` option in the control file. **The first part of the output summarizes the input data**. In particular there is a short description of the data for each locus, followed by the alignments in compressed form : i.e. sites that yield the same likelihood (e.g. identical data according to the substitution model) are collapsed into a single site and a weight (number of times observed) is set for each such cluster of sites.
+Output shown on screen is also logged in the file specified by the `outfile` option in the control file. 
+See a sample [output file](https://raw.githubusercontent.com/bpp/bpp-tutorial/master/data/out.txt) for the Horned Lizards.
+
+**The first part of the output summarizes the input data**. In particular there is a short description of the data for each locus, followed by the alignments in compressed form : i.e. sites that yield the same likelihood (e.g. identical data according to the substitution model) are collapsed into a single site and a weight (number of times observed) is set for each such cluster of sites.
 ```
 Analysis started at: Fri Aug 13 18:49:24 2021
 Using BPP version: 4.4.1
