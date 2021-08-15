@@ -72,8 +72,7 @@ tar zxvf HornedLizardsData.tar.gz
 cd HornedLizardsData
 
 # Create two folders for running two independent analysis
-mkdir -p A11/R1
-mkdir -p A11/R2
+mkdir -p A11/R1 A11/R2
 
 # Execute one run
 cd A11/R1
