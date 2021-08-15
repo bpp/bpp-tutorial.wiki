@@ -67,9 +67,9 @@ seed =  -1
 
 # input and output files
 seqfile  = ../phryno.txt           # sequence file (per-locus alignments)
-Imapfile = ../phryno5s.Imap.txt   # assignments of samples to species
+Imapfile = ../phryno5s.Imap.txt    # assignments of samples to species
 outfile  = out.txt                 # output log file
-mcmcfile = mcmc.txt               # file to log mcmc samples
+mcmcfile = mcmc.txt                # file to log mcmc samples
 
 # Selection of analysis type by setting options "speciesdelimitation" and "speciestree"
 # A00 - estimation of parameters on fixed phylogeny
