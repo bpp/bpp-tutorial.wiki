@@ -1,7 +1,7 @@
 We will use the Coast Horned Lizard dataset of [Leaché et al. (2009)](https://doi.org/10.1073/pnas.0906380106).
 The dataset was analyzed by [Yang and Rannala (2014)](https://doi.org/10.1093/molbev/msu279) using an earlier version of BPP.
 
-![](https://github.com/bpp/bpp-tutorial/blob/master/img/HornedLizardsCalifornia.jpg)
+![](https://github.com/bpp/bpp-tutorial/blob/master/figs/HornedLizardsCalifornia.jpg)
 
 The dataset consists of two nuclear loci
 
