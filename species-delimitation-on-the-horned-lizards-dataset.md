@@ -12,6 +12,7 @@ The dataset consists of two nuclear loci
 
 Assignment is based on an mtDNA phylogeny, with five phylogeographic groups arranged latitudinally.
 
+#### Next: [Control file format and options](https://github.com/bpp/bpp-tutorial/wiki/Control-file-format-and-options)
 
 ***
 ## References
