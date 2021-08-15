@@ -69,6 +69,7 @@ export PATH=$PATH:$HOME/bin
 mkdir DEMO; cd DEMO
 wget https://github.com/bpp/bpp-tutorial/raw/master/data/HornedLizardsData.tar.gz
 tar zxvf HornedLizardsData.tar.gz
+cd HornedLizardsData
 
 # Create two folders for running two independent analysis
 mkdir -p A11/R1
