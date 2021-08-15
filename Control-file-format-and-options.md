@@ -178,7 +178,7 @@ The figure below shows all 18 labelled histories for four taxa. Note that in the
 
 ![](https://github.com/bpp/bpp-tutorial/blob/master/figs/fig-trees4s.jpg)
 
-Example with 4 species:
+The table below enumerates the number of possible species, delimitations, trees and guide trees, given four populations.
 
 | # Species | # Delimitations | # Trees  | # Guide trees | Product  |
 | :-------: | :-------------: | :------: | :-----------: | :------: |
