@@ -38,3 +38,5 @@ For all BPP analyses there are three necessary input files:
 2. The **Sequence file** that contains the aligned sequences
 
 3. The **control file** that contains all the parameters for the analysis and the paths to input and output files
+
+#### Next: [Dataset](https://github.com/bpp/bpp-tutorial/wiki/species-delimitation-on-the-horned-lizards-dataset)
