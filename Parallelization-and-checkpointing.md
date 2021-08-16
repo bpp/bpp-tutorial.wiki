@@ -76,3 +76,13 @@ threads = 4 1 2
 will specify the first four cores of CPU 1.
 
 The option `threads = 4 1 1` or equivalently `threads = 4` would use the first two cores of CPU 1 and the first two cores of CPU 2, and should be avoided.
+
+
+## Checkpointing
+
+Checkpointing can be enabled using the option `checkpoint`. There are two formats:
+
+```
+checkpoint = X      # Creates a single checkpoint after the X-th MCMC sample (including burnin)
+checkpoint = X Y    # Creates additional checkpoints every Y steps
+```
