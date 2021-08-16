@@ -199,6 +199,7 @@ Priors on the number of species:
 |     3     | (6*3)/66 = **0.273**  | (6*3)/63 = **0.286**  | 1/4 = **0.25** | 1/4 = **0.25** |
 |     4     | 18/66 = **0.273**     |  15/63 = **0.238**    | 1/4 = **0.25** | 1/4 = **0.25** |
 
+We then use these probabilities to calculate the prior probabilities on delimitations. For example, considering Prior 2. We have a probability of 0.25 for 2 species. There are 15 delimitation models in total for 2 species. The probability for a delimitation model of the form (A-BCD) is thus `0.25*3/15=0.05`, while the probability for the form (AB-CD) is `0.25*1/15 = 0.0167`.
 
 ### Priors on theta and tau
 
