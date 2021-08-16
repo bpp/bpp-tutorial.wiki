@@ -19,7 +19,7 @@ See the [Imap file](https://raw.githubusercontent.com/bpp/bpp-tutorial/master/da
 
 ## Sequence file
 
-BPP takes as input a single file containing all aligned loci of a dataset. In this file, the alignments are arranged one after the other, in contrast to other phylogenetic software that usually concatenate them one next to the other.
+BPP takes as input a **single file containing all aligned loci of a dataset**. In this file, the alignments are arranged one after the other, in contrast to other phylogenetic software that usually concatenate them one next to the other.
 
 The **sequence file format** is as follows:
 
