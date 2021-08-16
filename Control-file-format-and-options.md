@@ -173,7 +173,7 @@ specific number of species among the compatible models of species delimitation a
 phylogeny in proportion to the number of compatible label histories.
 * **3** : Same as Prior 2 but instead divides the probability among the compatible models uniformly.
 
-**Note: Priors 0 and 1 can be used in all four analyses types (A00,A01,A10,A11) while Priors 2 and 3 may be used only for A11 (joint species tree estimation and species delimitation).**
+**Note: Priors 0 and 1 can be used in three analyses types (A01,A10,A11) while Priors 2 and 3 may be used only for A11 (joint species tree estimation and species delimitation).**
 
 The figure below shows all 18 labelled histories for four taxa. Note that in the coalescent process, symmetric (balanced) rooted trees have roughly twice the probability of appearance compared to the remaining trees. For example, the balanced tree `((a,b),(c,d));` may appear twice: with (a,b) coalescing before (c,d) or after.
 
