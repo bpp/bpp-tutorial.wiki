@@ -128,7 +128,8 @@ sampfreq = 2        # log sample every 2nd step (after burnin)
 nsample = 100000    # number of samples to log in mcmcfile
 
 # threads
-threads = 2 1 1
+# threads = 2          # threads = threads
+threads = 2 1 1        # threads = threads starting_core step
 ```
 
 ### Species delimitation algorithms
