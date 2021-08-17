@@ -28,4 +28,4 @@ In one hour we will cover the following topics:
 
 ## [Parallelization and checkpointing](Parallelization-and-checkpointing)
 
-## [Contact, questions, support](Contact-questions-support]
+## [Contact, questions, support](Contact-questions-support)
