@@ -214,7 +214,7 @@ thetaprior = beta p q min max   # Beta(p,q,min,max)
 
 The prior for the the root node &tau; is:
 ```
-tauaprior = gamma a b           # Gamma(a,b)
+tauprior = gamma a b           # Gamma(a,b)
 tauprior  = invgamma a b        # Inverse-Gamma(a,b)
 ```
 In our demo, we use a diffuse prior by setting the shape a=2, and we adjust the rate parameter (b) to reflect the mean (a/b).
