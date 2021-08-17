@@ -27,3 +27,5 @@ In one hour we will cover the following topics:
 * [Output files](https://github.com/bpp/bpp-tutorial/wiki/Running-BPP-and-inspecting-the-output#Output-files)
 
 ## [Parallelization and checkpointing](Parallelization-and-checkpointing)
+
+## Contact, questions, support
