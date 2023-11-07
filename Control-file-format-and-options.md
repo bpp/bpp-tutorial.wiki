@@ -240,4 +240,4 @@ curve(dinvgamma(x,a,b), from=0, to=0.01)
 qinvgamma(c(0.025, 0.975), a, b)   # calculates the 95% interval
 
 ```
-#### Next: [Demo](https://github.com/bpp/bpp-tutorial/wiki/Running-BPP-and-inspecting-the-output)
+#### Next: [Parallelization and checkpointing](Parallelization-and-checkpointing)
